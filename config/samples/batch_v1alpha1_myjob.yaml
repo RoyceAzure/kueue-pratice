@@ -1,0 +1,9 @@
+apiVersion: batch.royce.dev/v1alpha1
+kind: MyJob
+metadata:
+  labels:
+    app.kubernetes.io/name: kueue-practice
+    app.kubernetes.io/managed-by: kustomize
+  name: myjob-sample
+spec:
+  # TODO(user): Add fields here
